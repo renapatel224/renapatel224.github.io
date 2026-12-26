@@ -18,4 +18,4 @@ Individual project. Africa's rate peaked in 2003, then fell 19% by 2013.
 
 ## About the site
 
-Plain HTML, CSS and JavaScript in one file, `index.html`, hosted on GitHub Pages.
+Plain HTML and CSS, hosted on GitHub Pages. The images are from my Power BI and Tableau dashboards.
