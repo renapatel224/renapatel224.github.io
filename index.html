@@ -1,115 +1,166 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Rena Patel | Supply chain and analytics portfolio</title>
-<meta name="description" content="Rena Patel studies supply chain and business analytics at Rutgers. See her dashboard projects and experience.">
+<meta name="description" content="Rena Patel studies supply chain and business analytics at Rutgers. See her Power BI and Tableau projects and experience.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#13100e;--panel:#1d1916;--line:#3a322b;--ink:#f0e9df;--soft:#b9ac9d;--camel:#cfa477}
+:root{color-scheme:dark;--bg:#000;--panel:#171615;--line:#3b3835;--ink:#f1eee9;--soft:#b8b2aa;--mid:#8c857d}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}.in{max-width:1120px;margin:auto}
-h1,h2{font-family:"Pinyon Script","Snell Roundhand",cursive;font-weight:400;line-height:1.05;margin:0}
-h2{font-size:clamp(44px,6vw,64px);margin-bottom:28px}
-h3{font-size:clamp(23px,3vw,30px);line-height:1.2;font-weight:600;margin:0 0 12px;text-wrap:balance}
-p{margin:0 0 16px;max-width:64ch}a{color:var(--camel);text-underline-offset:4px}
-.soft{color:var(--soft)}.small{font-size:14px;color:var(--soft)}
-:focus-visible{outline:2px solid var(--camel);outline-offset:3px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style></head><body>
-<style>
-.hero{display:grid;grid-template-columns:55fr 45fr;min-height:min(680px,92vh)}
-.hero>div{padding:28px 5vw 48px max(5vw,20px);display:flex;flex-direction:column}
-.hero>i{background:#13100e url(croc.jpg) center/cover}
-nav{display:flex;flex-wrap:wrap;gap:4px 24px}nav a{color:var(--soft);text-decoration:none;padding:10px 0}nav a:hover{color:var(--ink)}
-.hero section{margin:auto 0;padding-top:32px}
-h1{font-size:clamp(64px,10vw,118px);margin-bottom:22px}
-.lead{font-size:clamp(19px,2.3vw,23px);line-height:1.45;max-width:30ch}
-.btn{display:inline-block;background:var(--camel);color:#13100e;font-weight:600;text-decoration:none;padding:12px 22px;margin-top:12px}
-@media(max-width:640px){.hero{grid-template-columns:1fr;min-height:0}.hero>i{height:220px;order:-1}}
-</style>
-<header class="hero"><div>
-<nav aria-label="Main"><a href="#work">Project</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-<section><h1>Rena Patel</h1>
-<p class="lead">I study supply chain and business analytics at Rutgers, and I like turning messy data into dashboards people can use.</p>
-<p class="soft">Looking for a summer 2027 supply chain or analytics internship in the New Jersey and New York area.</p>
-<a class="btn" href="#work">See my project</a></section>
-</div><i aria-hidden="true"></i></header>
-
-<style>
-.work{background:var(--panel)}
+.band{padding:clamp(48px,6vw,84px) max(5vw,20px)}.in{max-width:1120px;margin:auto}.alt{background:var(--panel)}
+h1{font-size:clamp(44px,6.5vw,76px);line-height:1.02;font-weight:700;letter-spacing:-.02em;margin:0 0 20px}
+h2{font-size:clamp(30px,4vw,42px);line-height:1.1;font-weight:700;margin:0 0 28px}
+.bar{background:var(--ink);color:#000;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;justify-content:space-between;padding:14px clamp(18px,3vw,32px)}
+.bar h3{font-size:clamp(20px,2.5vw,25px);line-height:1.25;font-weight:700}.bar span{font-size:15px;font-weight:500;color:#45413c}
+.card{background:var(--panel);margin-bottom:40px;scroll-margin-top:20px}.card:last-child{margin-bottom:0}.body{padding:clamp(20px,3vw,32px)}.body>.two>div>p:last-child{margin:0}
+h3,h4{font-size:16px;font-weight:600;margin:0}
+p{margin:0 0 16px;max-width:64ch}a{color:var(--ink);text-underline-offset:4px}
+.soft{color:var(--soft)}.small{font-size:14px;color:var(--soft);margin:18px 0 0;max-width:none}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;padding:12px 22px;margin-top:8px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .two{display:grid;grid-template-columns:3fr 2fr;gap:24px 56px}
 dl{margin:0}dt{color:var(--soft);font-size:14px}dd{margin:0 0 14px}
-.dash{background:var(--bg);margin:32px 0;padding:clamp(18px,3vw,34px)}
+.box{border-top:1px solid var(--line);margin-top:26px;padding-top:26px}
 .seg{display:flex;flex-wrap:wrap;gap:8px}
-button{font:500 16px/1 inherit;font-family:inherit;min-height:44px;padding:0 18px;background:none;color:var(--ink);border:1px solid var(--line);cursor:pointer}
-button[aria-pressed=true]{background:var(--ink);color:#13100e;border-color:var(--ink)}
-.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:28px 0 34px}
-.kpi b{display:block;font-size:clamp(26px,3.6vw,40px);font-weight:600;line-height:1.15;font-variant-numeric:tabular-nums}
+button{font:500 16px/1.2 "Hanken Grotesk",system-ui,sans-serif;min-height:44px;padding:0 16px;background:none;color:var(--ink);border:1px solid var(--line);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hd{min-height:44px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin-bottom:14px}
+svg{display:block;width:100%;height:300px}svg text{fill:var(--soft);font-size:13px}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:26px 0 0}
+.kpi b{display:block;font-size:clamp(26px,3.4vw,38px);font-weight:600;line-height:1.15;font-variant-numeric:tabular-nums}
 .kpi span{font-size:14px;color:var(--soft)}
-.ch{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px}
-.ch h4{margin:0;font-size:16px;font-weight:600}.hd{min-height:44px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-bottom:12px}
-.row{margin-bottom:12px;transition:opacity .2s}.row p{display:flex;justify-content:space-between;gap:12px;margin:0 0 5px;font-size:15px;max-width:none}
-.row i{display:block;height:12px;background:#8f7f6f}.row.on i{background:var(--camel)}.row.off{opacity:.35}
+.ch{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px;margin-top:32px}
+.row{margin-bottom:12px}.row p{display:flex;justify-content:space-between;gap:12px;margin:0 0 5px;font-size:15px;max-width:none}
+.row i{display:block;height:10px;background:var(--mid)}.row.on i{background:var(--ink)}.row.off{opacity:.45}
 @media(max-width:760px){.two,.ch{grid-template-columns:1fr}.kpi{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+nav{display:flex;flex-wrap:wrap;gap:4px 24px}nav a{color:var(--soft);text-decoration:none;padding:10px 0}nav a:hover{color:var(--ink)}
+.hero{padding-top:24px;border-bottom:1px solid var(--line)}.hero .two{align-items:end;padding-top:clamp(40px,7vw,96px)}
+.lead{font-size:clamp(19px,2.2vw,22px);line-height:1.45;max-width:34ch}
+.idx a{display:block;text-decoration:none;border-top:1px solid var(--line);padding:16px 0}.idx a:last-child{border-bottom:1px solid var(--line)}
+.idx a:hover b{text-decoration:underline}.idx b{display:block;font-weight:600;line-height:1.35}.idx span{font-size:14px;color:var(--soft)}
 </style>
+<header class="band hero"><div class="in">
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="two"><div><h1>Rena Patel</h1>
+<p class="lead">I study supply chain and business analytics at Rutgers, and I like turning messy data into dashboards people can use.</p>
+<p class="soft">Looking for a summer 2027 supply chain or analytics internship in the New Jersey and New York area.</p>
+<a class="btn" href="#projects">See my projects</a></div>
+<div class="idx"><a href="#ingredion"><b>Private Label Manufacturer Dashboard</b><span>Ingredion externship, Tableau</span></a>
+<a href="#recovery"><b>NYC Taxi and Rideshare Recovery</b><span>Power BI, DAX</span></a>
+<a href="#zones"><b>NYC Taxi Performance Dashboard</b><span>Power BI, Excel</span></a>
+<a href="#tb"><b>Global Tuberculosis Burden</b><span>Tableau</span></a></div></div>
+</div></header>
 <main>
-<section class="band work" id="work"><div class="in"><h2>Project</h2>
-<div class="two"><div><h3>Two airports lead NYC taxi and rideshare pickups</h3>
-<p>Our team compared Uber, Lyft and yellow cab trips from May 2026 to see where and when demand builds, and what operators could do about it.</p>
-<p>LaGuardia and JFK were the top two pickup zones. Weekday trips peaked around 6 p.m., so we recommended more driver coverage in the early evening and airport staging planned around pickup demand.</p></div>
-<dl><dt>My part</dt><dd>Performance dashboard, pickup and drop-off zone analysis, final recommendations</dd>
-<dt>Team</dt><dd>Four students, Transformation in the Digital Era, Rutgers, fall 2026</dd>
-<dt>Tools</dt><dd>Power BI, Power Query, Excel</dd></dl></div>
-
-<div class="dash"><div class="seg" id="svc" role="group" aria-label="Filter by service"></div>
+<section class="band" id="projects"><div class="in"><h2>Projects</h2>
+<article class="card" id="ingredion"><div class="bar"><h3>Private Label Manufacturer Dashboard</h3><span>Ingredion externship, fall 2026</span></div>
+<div class="body"><div class="two"><div><p>A Tableau dashboard that helps a team compare private label food manufacturers and find good matches for retailers.</p>
+<p>It brings company size, number of facilities, co-packing availability, market presence and commercial fit into one view, so users can narrow a long list quickly.</p>
+<p><span class="soft">Company data stays private, so the dashboard isn't shown here.</span></p>
+</div>
+<dl><dt>My role</dt><dd>Built this dashboard and co-led the eight-person externship team</dd>
+<dt>Tools</dt><dd>Tableau, Excel</dd>
+</dl></div>
+</div></article>
+<article class="card" id="recovery"><div class="bar"><h3>NYC Taxi and Rideshare Recovery, 2019 to 2026</h3><span>Individual project</span></div>
+<div class="body"><div class="two"><div><p>A Power BI report on 1.7 million Uber, Lyft and yellow cab trips, showing how each service came back after COVID-19 and where the money is made.</p>
+<p><b>Key finding:</b> airport trips were 8% of rides but 25% of estimated gross profit.</p>
+<p>By May 2026, total trips were back to 97% of their 2019 level. Lyft had nearly doubled, while yellow cabs were at about half.</p>
+</div>
+<dl><dt>What I built</dt><dd>Three dashboard pages, DAX measures for profit per trip and profit ratio, pickup and drop-off maps, and filters for airport, weekend and holiday trips</dd>
+<dt>Tools</dt><dd>Power BI, DAX</dd>
+</dl></div>
+<div class="box"><div class="hd"><h4 id="mt">Trips in sample, each May</h4><div class="seg" id="met" role="group" aria-label="Choose a measure"></div></div>
+<svg id="c1" role="img" aria-label="Line chart by service, 2019 to 2026"></svg>
+<p class="small">Web version of figures from my report. Data: 1% sample of NYC Taxi &amp; Limousine Commission trip records for May of each year. Gross profit is the report's estimate.</p></div></div></article>
+<article class="card" id="zones"><div class="bar"><h3>NYC Taxi Performance Dashboard, May 2026</h3><span>My part of a four-person project</span></div>
+<div class="body"><div class="two"><div><p>A dashboard comparing trips, distance and fares across Uber, Lyft and yellow cabs, with the busiest pickup and drop-off zones.</p>
+<p><b>Key finding:</b> LaGuardia and JFK were the top two pickup zones.</p>
+<p>Weekday trips peaked around 6 p.m., so we recommended more driver coverage in the early evening and airport staging planned around pickup demand.</p>
+</div>
+<dl><dt>What I built</dt><dd>Performance dashboard, pickup and drop-off zone analysis, final recommendations</dd>
+<dt>Tools</dt><dd>Power BI, Power Query, Excel</dd>
+</dl></div>
+<div class="box"><div class="seg" id="svc" role="group" aria-label="Filter by service"></div>
 <div class="kpi" id="kpi" aria-live="polite"></div>
 <div class="ch"><div><div class="hd"><h4>Trips by service</h4></div><div id="trips"></div></div>
-<div><div class="hd"><h4>Busiest zones, all services</h4><div class="seg" id="dir" role="group" aria-label="Pickups or drop-offs"></div></div><div id="zones"></div></div></div>
-<p class="small" style="margin:18px 0 0;max-width:none">Web version of our Power BI and Excel dashboard, using the same figures. Data: 1% sample of NYC Taxi &amp; Limousine Commission trip records, May 2026. Drop-offs show named zones only.</p></div>
+<div><div class="hd"><h4>Busiest zones, all services</h4><div class="seg" id="dir" role="group" aria-label="Pickups or drop-offs"></div></div><div id="zn"></div></div></div>
+<p class="small">Web version of our dashboard, using the same figures. Data: 1% sample of NYC Taxi &amp; Limousine Commission trip records, May 2026. Drop-offs show named zones only.</p></div></div></article>
+<article class="card" id="tb"><div class="bar"><h3>Global Tuberculosis Burden, 1990 to 2013</h3><span>Individual project</span></div>
+<div class="body"><div class="two"><div><p>A Tableau dashboard comparing tuberculosis across countries and regions.</p>
+<p><b>Key finding:</b> Africa's rate peaked in 2003, then fell 19% by 2013.</p>
+<p>Rates and totals point to different places. Swaziland had the highest rate in 2013, while India had the most new cases, about 2.1 million.</p>
+</div>
+<dl><dt>What I built</dt><dd>World map, regional trend lines, country rankings, a view of new cases against deaths, and a regional rate that accounts for population</dd>
+<dt>Tools</dt><dd>Tableau</dd>
+</dl></div>
+<div class="box"><div class="hd"><h4>New TB cases per 100,000 people, by region</h4></div>
+<svg id="c2" role="img" aria-label="Line chart of TB incidence by region, 1990 to 2013. Africa rises from 272 to 345 in 2003, then falls to 280."></svg>
+<p class="small">Web version of a chart from my dashboard. Data: World Health Organization country estimates, 1990 to 2013.</p></div></div></article>
 </div></section>
 
-
-<style>
-.about{background:var(--bg)}ul{list-style:none;padding:0;margin:0}
-.about li{padding:14px 0;border-top:1px solid var(--line)}.about li b{display:block;font-weight:600}
-.leo{height:clamp(90px,14vw,170px);background:url(leopard.jpg) center/cover}
-footer{padding-block:clamp(48px,7vw,88px)}
-</style>
-<section class="band about" id="about"><div class="in"><h2>About me</h2>
-<div class="two"><div><p>I'm a junior at Rutgers Business School, double majoring in Supply Chain Management and Business Analytics and Information Technology. I graduate in May 2028.</p>
+<style>.job li{padding:14px 0;border-top:1px solid var(--line)}.job b{display:block;font-weight:600}ul{list-style:none;padding:0;margin:0}.job li:first-child{border:0;padding-top:0}</style>
+<section class="band" id="about" style="padding-top:0"><div class="in two" style="gap:40px"><div class="card" style="margin:0"><div class="bar"><h3>About me</h3></div><div class="body">
+<p>I'm a junior at Rutgers Business School, double majoring in Supply Chain Management and Business Analytics and Information Technology. I graduate in May 2028.</p>
 <p>I enjoy analyst work most when it ends in something practical, like a tracker a team opens every day or a dashboard that settles a question.</p>
-<h3 style="margin-top:28px">Tools</h3>
-<p>Strongest in Power BI and Excel. I also work in Tableau, SQL and Python, and I've used Costpoint, SharePoint and Jira on the job.</p>
-<p>I speak English, Hindi, Gujarati and Spanish.</p></div>
-<div><h3>Experience</h3><ul>
+<p><b>Tools:</b> Strongest in Power BI and Excel. I also work in Tableau, SQL and Python, and I've used Costpoint, SharePoint and Jira on the job.</p>
+<p><b>Languages:</b> English, Hindi, Gujarati and Spanish.</p></div></div>
+<div class="card job"><div class="bar"><h3>Experience</h3></div><div class="body"><ul>
 <li><b>Contracts Intern, Aleut Federal</b><span class="soft">Contract tracking in Excel and contract data entry in Costpoint. October 2026 to present.</span></li>
-<li><b>Data Analytics Extern, Ingredion</b><span class="soft">Co-led a team of eight. Fall 2026.</span></li>
+<li><b>Data Analytics Extern, Ingredion</b><span class="soft">Built a Tableau dashboard and co-led a team of eight. Fall 2026.</span></li>
 <li><b>Supply Chain Intern, COPT</b></li>
 <li><b>Shift Supervisor, CVS</b></li></ul></div></div></div></section>
 </main>
-<div class="leo" aria-hidden="true"></div>
-<footer class="band" id="contact"><div class="in"><h2>Let's talk</h2>
+<footer class="band alt" id="contact"><div class="in"><h2>Get in touch</h2>
 <p>If you're hiring supply chain or analytics interns for summer 2027, I'd love to hear from you.</p>
 <a class="btn" href="https://www.linkedin.com/in/rena-patel-nj/">Message me on LinkedIn</a></div></footer>
 <script>
 {
+const $=i=>document.getElementById(i),n=x=>x.toLocaleString('en-US');
+const seg=(id,a,v,go)=>{$(id).innerHTML=a.map(x=>`<button type="button" data-v="${x}" aria-pressed="${x===v}">${x}</button>`).join('');
+$(id).onclick=e=>{const b=e.target.dataset.v;if(!b)return;$(id).querySelectorAll('button').forEach(q=>q.setAttribute('aria-pressed',q.dataset.v===b));go(b)}};
+
+// Line chart: series = [name, values, colour, dash]
+function line(id,x0,ticks,max,step,fmt,series){
+const s=$(id),W=s.clientWidth,H=300,L=46,R=W<520?122:140,T=12,B=28,N=series[0][1].length;
+const X=i=>L+i*(W-L-R)/(N-1),Y=v=>H-B-v/max*(H-B-T);let o='';
+for(let v=0;v<=max+1e-9;v+=step)o+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${fmt(v)}</text>`;
+for(const t of ticks)o+=`<text x="${X(t-x0)}" y="${H-6}" text-anchor="middle">${t}</text>`;
+let last=-99;for(const e of series.map(q=>[q[0],q[1],q[2],q[3]||'',Y(q[1][N-1])]).sort((a,b)=>a[4]-b[4])){
+const y=last=Math.max(e[4],last+17);
+o+=`<polyline fill="none" stroke="${e[2]}" stroke-width="2.5" stroke-dasharray="${e[3]||''}" points="${e[1].map((v,i)=>X(i)+','+Y(v)).join(' ')}"/><text x="${W-R+8}" y="${y+4}" style="fill:var(--ink)">${e[0]} ${fmt(e[1][N-1])}</text>`}
+s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o}
+
+const M={'Trips':['Trips in sample, each May',160,40,v=>v?Math.round(v)+'K':'0',[157.317,42.803,107.24,132.502,142.772,155.357,150.305,153.29],[35.968,16.254,38.066,48.101,55.332,51.601,60.462,67.764],[74.787,3.342,24.466,35.027,34.223,35.989,40.432,38.859]],
+'Passenger pay':['Passenger payments in sample, each May',6,2,v=>v?'$'+(v%1?v.toFixed(1):v)+'M':'0',[3.484,.877,2.99,4.354,4.719,5.306,5.437,5.636],[.971,.367,1.116,1.469,1.644,1.738,1.965,2.273],[1.525,.065,.479,.793,1.029,1.053,1.185,1.168]],
+'Profit per trip':['Estimated gross profit per trip, each May',15,5,v=>v?'$'+(v%1?v.toFixed(2):v):'0',[4.67,5.51,7.85,9.55,9.84,9.8,10.81,10.76],[7.11,5.93,8.47,8.37,7.57,9.07,8.49,9.11],[8.47,8.86,7.96,8.9,14.74,13.64,13.14,13.13]]};
+let met='Trips';
+const c1=()=>{const m=M[met];$('mt').textContent=m[0];line('c1',2019,[2019,2021,2023,2026],m[1],m[2],m[3],[['Uber',m[4],'#f1eee9'],['Lyft',m[5],'#b8a996','7 5'],['Yellow cab',m[6],'#8c857d','2 4']])};
+const c2=()=>line('c2',1990,[1990,2000,2013],400,100,v=>v,[
+['Africa',[272,277,280,284,292,300,307,313,324,331,337,342,345,345,344,342,335,329,321,315,304,296,288,280],'#f1eee9'],
+['SE Asia',[220,217,221,218,215,220,218,216,221,218,223,220,218,215,218,215,207,205,202,200,192,190,188,181],'#b8a996'],
+['E. Med.',[136,134,135,135,135,136,135,134,134,132,132,129,128,128,127,126,124,123,123,122,122,123,121,120],'#8c857d'],
+['W. Pacific',[163,154,152,150,141,140,138,131,130,123,122,121,115,113,107,106,105,99,98,97,96,90,89,87],'#8c857d','7 5'],
+['Europe',[43,46,50,54,59,62,65,67,68,69,69,68,67,66,63,62,59,55,52,50,47,44,41,40],'#8c857d','2 4'],
+['Americas',[55,54,53,52,51,48,46,45,43,42,41,38,37,36,35,34,33,32,32,31,31,30,30,29],'#6d6761']]);
+seg('met',Object.keys(M),met,v=>{met=v;c1()});
+const ro=new ResizeObserver(()=>{c1();c2()});ro.observe($('c1'));
+
 const S=[['Uber',152954,4.94,29.3,1.48],['Lyft',68103,4.81,26.7,1.37],['Yellow cab',38866,3.45,21.4,1.26]];
 const Z={Pickups:[['LaGuardia Airport',5577],['JFK Airport',5113],['Midtown Center',3896],['Upper East Side South',3751],['East Village',3524]],
 'Drop-offs':[['LaGuardia Airport',5009],['JFK Airport',4642],['Upper East Side South',3474],['Midtown Center',3367]]};
-let svc='All',dir='Pickups';const $=i=>document.getElementById(i),n=x=>x.toLocaleString('en-US');
-const seg=(id,a,v)=>$(id).innerHTML=a.map(x=>`<button type="button" data-v="${x}" aria-pressed="${x===v}">${x}</button>`).join('');
+let svc='All',dir='Pickups';
 const bar=(l,v,m,c)=>`<div class="row ${c}"><p><span>${l}</span><span>${n(v)}</span></p><i style="width:${v/m*100}%"></i></div>`;
-const press=(id,v)=>$(id).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
 function draw(){
 const r=S.find(s=>s[0]===svc),k=r?[n(r[1]),r[2].toFixed(2)+' mi','$'+r[3].toFixed(2),'$'+r[4].toFixed(2)]:['259,923','4.73 mi','$27.52','3'];
 const l=['Trips in sample','Average distance','Average fare',r?'Average fare per minute':'Services compared'];
 $('kpi').innerHTML=k.map((x,i)=>`<div><b>${x}</b><span>${l[i]}</span></div>`).join('');
 $('trips').innerHTML=S.map(s=>bar(s[0],s[1],152954,r?(s===r?'on':'off'):'on')).join('');
-$('zones').innerHTML=Z[dir].map((z,i)=>bar(z[0],z[1],5577,i<2?'on':'')).join('');}
-seg('svc',['All',...S.map(s=>s[0])],svc);seg('dir',Object.keys(Z),dir);draw();
-$('svc').onclick=e=>{const v=e.target.dataset.v;if(v){svc=v;press('svc',v);draw()}};
-$('dir').onclick=e=>{const v=e.target.dataset.v;if(v){dir=v;press('dir',v);draw()}};
+$('zn').innerHTML=Z[dir].map((z,i)=>bar(z[0],z[1],5577,i<2?'on':'')).join('')}
+seg('svc',['All',...S.map(s=>s[0])],svc,v=>{svc=v;draw()});seg('dir',Object.keys(Z),dir,v=>{dir=v;draw()});draw();
 }
 </script></body></html>

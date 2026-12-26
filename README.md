@@ -1,16 +1,21 @@
 # Rena Patel | Portfolio
 
-Personal portfolio site for supply chain and analytics projects.
+Live site: https://renapatel224.github.io
 
 ## Projects
 
-**NYC taxi and rideshare analysis** (Power BI, Power Query, Excel)
-Four-person class project at Rutgers comparing Uber, Lyft and yellow cab trips from a 1% sample of May 2026 NYC Taxi & Limousine Commission records (259,923 trips). My part was the performance dashboard, the pickup and drop-off zone analysis, and the final recommendations.
+**Private Label Manufacturer Dashboard** (Tableau, Excel)
+Built during my Ingredion externship to compare private label food manufacturers. Company data is private and not included here.
 
-- LaGuardia (5,577) and JFK (5,113) were the top two pickup zones
-- Weekday trips peaked around 6 p.m.
-- We recommended more early evening driver coverage and airport staging based on pickup demand
+**NYC Taxi and Rideshare Recovery, 2019 to 2026** (Power BI, DAX)
+Individual project on 1.7 million trips. Airport trips were 8% of rides but 25% of estimated gross profit.
+
+**NYC Taxi Performance Dashboard, May 2026** (Power BI, Power Query, Excel)
+My part of a four-person project: the performance dashboard, zone analysis and final recommendations.
+
+**Global Tuberculosis Burden, 1990 to 2013** (Tableau)
+Individual project. Africa's rate peaked in 2003, then fell 19% by 2013.
 
 ## About the site
 
-Plain HTML, CSS and JavaScript, hosted on GitHub Pages. `index.html` holds the whole page, and the two images are background textures.
+Plain HTML, CSS and JavaScript in one file, `index.html`, hosted on GitHub Pages.
