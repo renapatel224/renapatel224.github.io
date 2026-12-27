@@ -11,4 +11,4 @@ Live site: https://renapatel224.github.io
 
 ## About the site
 
-Plain HTML, CSS and a little JavaScript, hosted on GitHub Pages. Dashboard images are from my Power BI and Tableau projects. Photos by Davit Margaryan and Zac Ong on Unsplash.
+Plain HTML, CSS and a little JavaScript, hosted on GitHub Pages. Dashboard images are from my Power BI and Tableau projects. Photos by Duc Van and Zac Ong on Unsplash.
