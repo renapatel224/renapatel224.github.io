@@ -56,22 +56,37 @@ ul{list-style:none;padding:0;margin:0}
 .walk{position:relative;isolation:isolate}.walk::before{content:"";position:absolute;inset:0 0 auto;height:min(80vw,1000px);z-index:-1;opacity:.75;background:url(floor.jpg) center/cover;-webkit-mask:linear-gradient(#0000,#000 30% 50%,#0000);mask:linear-gradient(#0000,#000 30% 50%,#0000)}
 .about{background:linear-gradient(#000 0,#0000 20%,#00000059 48%,#000000d1 72%,#000),url(skyline.jpg) center top/cover;padding-top:clamp(220px,30vw,400px);text-align:center;text-shadow:0 1px 14px #000}
 .about h2{margin-bottom:24px}.about p{margin-inline:auto;font-size:18px}.about .links{margin:30px auto 0;font-size:18px}
-@media(max-width:760px){.pts{grid-template-columns:1fr}nav{padding-block:8px}nav div{gap:0 15px;font-size:15px}.lead{margin-bottom:14px}.sky{inset:0 0 auto;height:78svh;background-position:78% 50%;-webkit-mask:linear-gradient(#000 45%,#0000);mask:linear-gradient(#000 45%,#0000)}.hero::after{background:linear-gradient(#000a,#0006 120px,#0009 260px,#000000d9 440px)}.hero section{margin:0;padding:112px 20px 44px}.me{width:148px}h1{font-size:62px}h1 em{font-size:31px}.two,.half,.a,.b,.sk,.job{grid-template-columns:1fr}.a figure:first-child{grid-row:auto}.certs em{position:static;display:block}}
+.place{color:var(--soft);margin:0}.hero .lead{font-size:clamp(19px,1.7vw,23px);line-height:1.45;max-width:30em;margin-bottom:6px}
+.cta{display:inline-block;margin-top:18px;padding:18px 40px;border-radius:99px;background:linear-gradient(180deg,#fffdf6,#d9d3c4);color:#0b0b08;font-size:20px;font-weight:600;text-decoration:none;box-shadow:0 0 0 6px #eceae11f,0 0 50px #eceae152;transition:box-shadow .3s,translate .3s}.cta:hover{color:#000;translate:0 -2px;box-shadow:0 0 0 7px #eceae133,0 0 70px #eceae17a}.cta span{display:inline-block;margin-left:8px;transition:translate .3s}.cta:hover span{translate:5px 0}
+#about{padding-block:94px 40px}#about h2{margin-bottom:26px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:20px}.facts>div{padding:22px 28px 26px;border:1px solid #eceae12e;border-radius:26px;background:linear-gradient(165deg,#2b2a25e6,#15140fe6 38%,#090905e6);box-shadow:inset 0 1px 0 #eceae12b,0 24px 60px #000c}.facts h3{font-size:22px;font-style:italic;color:var(--champ);margin-bottom:10px}.facts p{margin:0;color:var(--soft)}.facts .big{font:400 clamp(26px,2.6vw,32px)/1.15 "Instrument Serif",serif;color:var(--bone);margin-bottom:6px}.facts .chips{margin-top:18px}
+.ctl{position:sticky;top:74px;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px;padding:8px;border:1px solid #eceae12e;border-radius:99px;background:#12120fd9;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 #eceae12b,0 14px 40px #000c}
+.ctl>div{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}.ctl button,.go button{font:inherit;color:var(--soft);background:none;border:0;cursor:pointer;border-radius:99px}.ctl [role=tab]{padding:9px 18px}.ctl [role=tab]:hover{color:#fff}.ctl [aria-selected=true]{background:#eceae1;color:#0b0b08;font-weight:500}.ctl [aria-selected=true]:hover{color:#000}.ctl b{display:none}
+.ctl .ar,.go button{flex:none;width:46px;height:46px;font-size:21px;line-height:1;color:var(--bone);border:1px solid #eceae13d;background:linear-gradient(160deg,#ffffff30,#ffffff0d 45%,#ffffff1a);box-shadow:inset 0 1px 0 #ffffff40;transition:background .3s,border-color .3s}.ctl .ar:hover,.go button:hover{border-color:#eceae1;background:#eceae1;color:#0b0b08}
+.slides>[hidden]{display:none}.slides>.sl{margin:0;animation:sl .5s cubic-bezier(.2,.8,.2,1)}@keyframes sl{from{opacity:0;translate:var(--from,40px) 0}}
+.go{position:fixed;right:max(18px,1.6vw);bottom:22px;z-index:8;display:grid;gap:10px}.go[hidden]{display:none}.go button{background-color:#12120fcc;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}.go button:disabled{opacity:.3;pointer-events:none}
+nav div a[aria-current]{color:#fff;text-decoration:underline;text-decoration-color:var(--champ)}
+@media(max-width:760px){.band,#about{padding-top:112px}.about{padding-top:260px}.facts{grid-template-columns:1fr}.ctl{top:86px}.go button:first-child{display:none}.ctl [role=tab]{display:none}.ctl b{display:block;font-weight:500}.go{right:12px;bottom:14px}.go button{width:42px;height:42px}.pts{grid-template-columns:1fr}nav{padding-block:8px}nav div{gap:0 15px;font-size:15px}.lead{margin-bottom:14px}.sky{inset:0 0 auto;height:78svh;background-position:78% 50%;-webkit-mask:linear-gradient(#000 45%,#0000);mask:linear-gradient(#000 45%,#0000)}.hero::after{background:linear-gradient(#000a,#0006 120px,#0009 260px,#000000d9 440px)}.hero section{margin:0;padding:112px 20px 44px}.me{width:148px}h1{font-size:62px}h1 em{font-size:31px}.two,.half,.a,.b,.sk,.job{grid-template-columns:1fr}.a figure:first-child{grid-row:auto}.certs em{position:static;display:block}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body id="top">
-<nav aria-label="Main"><a class="logo" href="#top">Rena Patel</a><div><a href="#top">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Main"><a class="logo" href="#top">Rena Patel</a><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
 <header class="hero"><div class="sky" role="img" aria-label="Stone and slatted pillars along a softly lit walkway at night, with a dark garden behind"></div>
-<section aria-label="About me"><div class="me"><img src="rena-patel.png" width="834" height="812" alt="Rena Patel"></div>
+<section aria-label="Introduction"><div class="me"><img src="rena-patel.png" width="834" height="812" alt="Rena Patel"></div>
 <h1>Rena Patel<em>Supply Chain, Analytics &amp; Technology</em></h1>
-<p class="lead">I'm a junior at Rutgers Business School, double majoring in Supply Chain Management and Business Analytics &amp; Information Technology, graduating in May 2028. I have experience in data analytics, contract administration, procurement and supply chain operations, and I'm based in the New York and New Jersey area.</p>
-<p class="lead">I enjoy data visualization, AI automation and using new tools to improve how a business runs. Outside of work, I like community service, taekwondo, ceramics and snowboarding.</p>
-<p class="lead">I'm looking for a summer 2027 internship and open to roles across IT, analytics and every area of supply chain, including procurement, logistics, planning and operations.</p>
+<p class="lead">Double major at Rutgers Business School, looking for a summer 2027 internship.</p>
+<p class="place">New York and New Jersey area</p>
 <p class="links"><a href="https://www.linkedin.com/in/rena-patel-nj/">linkedin.com/in/rena-patel-nj</a><a href="mailto:rena.patel224@gmail.com">rena.patel224@gmail.com</a></p>
-<a class="glass" href="#projects">View my projects</a></section>
+<a class="cta" href="#projects">View my projects <span aria-hidden="true">&rarr;</span></a></section>
 </header>
 <main>
+<section class="band" id="about"><div class="in"><h2>About <em>Me</em></h2>
+<div class="facts">
+<div><h3>Education</h3><p class="big">Rutgers Business School</p><p>Junior, graduating May 2028</p><ul class="chips"><li>Supply Chain Management</li><li>Business Analytics &amp; Information Technology</li></ul></div>
+<div><h3>Looking for</h3><p class="big">Summer 2027 internship</p><p>Open to IT, analytics and every area of supply chain</p><ul class="chips"><li>IT</li><li>Analytics</li><li>Procurement</li><li>Logistics</li><li>Planning</li><li>Operations</li></ul></div>
+<div><h3>Experience in</h3><p class="big">Data, contracts and supply chain</p><ul class="chips"><li>Data analytics</li><li>Contract administration</li><li>Procurement</li><li>Supply chain operations</li></ul></div>
+<div><h3>What I enjoy</h3><p class="big">Data visualization and AI automation</p><p>Using new tools to improve how a business runs</p><ul class="chips"><li>Community service</li><li>Taekwondo</li><li>Ceramics</li><li>Snowboarding</li></ul></div>
+</div></div></section>
 <section class="band" id="projects"><div class="in"><h2>Selected <em>Projects</em></h2>
-<article class="card" id="ingredion"><header class="bar"><h3>Private Label Manufacturer Dashboard</h3><span>Tableau, Excel</span></header>
+<div class="flip" data-label="Projects" data-names="Private Label Dashboard|MetLife Tickets|NYC Taxi &amp; Rideshare|Global Tuberculosis"><div class="slides"><article class="card" id="ingredion"><header class="bar"><h3>Private Label Manufacturer Dashboard</h3><span>Tableau, Excel</span></header>
 <div class="body"><ul class="pts"><li>Co-led an eight-person team cataloging approximately 2,000 U.S. and Canadian co-manufacturers in Excel for private label sales</li><li>Defined capability and certification criteria and refined a Claude AI master prompt to standardize sourcing and data validation</li><li>Built an interactive Tableau dashboard to analyze six key business metrics across the full co-manufacturer database</li><li>Designed the concept map that laid out the team's approach</li><li>Presented the research findings, Excel database and dashboard to Ingredion mentors at the final project handoff</li></ul>
 <div class="shots map"><figure><a href="ingredion-map.jpg"><img src="ingredion-map.jpg" width="1800" height="1006" alt="Concept map linking manufacturer data, Excel and Tableau to retailer profile, sales strategy, manufacturer fit and manufacturer profile"></a><figcaption>Concept map I designed for the final handoff</figcaption></figure></div>
 <p class="soft nda">Completed during my Ingredion externship under a non-disclosure agreement, so the dashboard and data are not shown.</p></div></article>
@@ -127,7 +142,7 @@ ul{list-style:none;padding:0;margin:0}
 <p class="small">Cropped views from my Tableau workbook. Data: World Health Organization country estimates.</p>
 </div></article>
 
-</div></section>
+</div></div></div></section>
 <section class="band dark slat" id="skills"><div class="in"><h2>Skills &amp; <em>Certifications</em></h2>
 <div class="sk"><div><h3>Skills</h3><h4>Data and analytics</h4><ul class="chips"><li>Excel</li><li>Power BI</li><li>Tableau</li><li>SQL</li><li>Python</li><li>Data visualization</li><li>Dashboard development</li><li>Data cleaning</li></ul><h4>Supply chain</h4><ul class="chips"><li>Procurement</li><li>Strategic sourcing</li><li>Supplier evaluation</li><li>Purchase orders</li><li>Inventory management</li><li>Contract administration</li></ul><h4>Systems</h4><ul class="chips"><li>Deltek Costpoint</li><li>Odoo</li><li>Jira</li><li>SharePoint</li><li>Microsoft 365</li></ul><h4>AI tools</h4><ul class="chips"><li>Claude</li><li>ChatGPT</li><li>Microsoft Copilot</li></ul><h4>Languages</h4><ul class="chips"><li>English</li><li>Spanish</li><li>Hindi</li><li>Gujarati</li></ul></div>
 <div><h3>Certifications</h3><ul class="certs">
@@ -135,17 +150,18 @@ ul{list-style:none;padding:0;margin:0}
 <li><b>Risk Job Simulation</b><span>Goldman Sachs, on Forage</span><em>2025</em></li>
 <li><b>Seal of Biliteracy</b><span>Spanish</span></li>
 </ul></div></div></div></section>
-<section class="band walk" id="experience"><div class="in"><h2><em>Experience</em></h2><ul class="jobs">
+<section class="band walk" id="experience"><div class="in"><h2><em>Experience</em></h2><div class="flip" data-label="Experience" data-names="Aleut Federal|Ingredion|CVS Health|COPT|Kumon"><ul class="slides jobs">
 <li class="job"><div><h3>Contracts Intern</h3><b>Aleut Federal</b><span>Remote</span><time>Oct 2026 to present</time></div><div><ul class="does"><li>Updated clauses across 50+ IDIQ contracts and task orders to support compliance</li><li>Process executed contract modifications across three business groups in Deltek Costpoint</li><li>Coordinate modification routing through Jira and maintain Excel trackers for progress and deadlines</li><li>Reconcile contract records against modification documents to verify dates, funding and contract values</li></ul><ul class="chips"><li>Microsoft Excel</li><li>Government contract administration</li><li>Costpoint</li><li>Jira</li><li>Attention to detail</li><li>Organization</li></ul></div></li>
 <li class="job"><div><h3>Data Analytics Extern &amp; Team Co-Lead</h3><b>Ingredion</b><span>Rutgers MBS Externship Exchange, remote</span><time>Sept to Dec 2026</time></div><div><ul class="does"><li>Co-led an eight-person team cataloging approximately 2,000 U.S. and Canadian co-manufacturers</li><li>Built an interactive Tableau dashboard on six key business metrics</li><li>Presented the research, Excel database and dashboard to Ingredion mentors</li></ul><ul class="chips"><li>Data analytics</li><li>Artificial intelligence (AI)</li><li>Tableau</li><li>Team leadership</li><li>Critical thinking</li><li>Presentation</li></ul></div></li>
 <li class="job"><div><h3>Shift Supervisor</h3><b>CVS Health</b><span>Whippany, NJ</span><time>June to Oct 2026</time></div><div><ul class="does"><li>Managed daily store operations, including cash reconciliation, inventory control and opening and closing</li><li>Monitored inventory levels and resolved stock discrepancies to keep records accurate</li><li>Processed shipments, organized backroom inventory and restocked merchandise</li></ul><ul class="chips"><li>Inventory management</li><li>Operations management</li><li>Retail operations</li><li>Leadership</li><li>Cash reconciliation</li><li>Multitasking</li></ul></div></li>
 <li class="job"><div><h3>Supply Chain Intern</h3><b>Comprehensive Orthopedic Physical Therapy (COPT)</b><span>Somerset, NJ</span><time>June to Aug 2025</time></div><div><ul class="does"><li>Coordinated procurement of medical equipment and supplies for two new clinic locations</li><li>Evaluated pricing, lead times and availability across 3+ vendors</li><li>Managed purchase orders in Odoo and kept inventory records for 100+ startup items</li></ul><ul class="chips"><li>Procurement</li><li>Strategic sourcing</li><li>Odoo</li><li>Market research</li><li>Business communications</li></ul></div></li>
 <li class="job"><div><h3>Data Entry Intern</h3><b>Kumon</b><span>Parsippany, NJ</span><time>May to June 2024</time></div><div><ul class="does"><li>Ran weekly audits and validation checks across 100+ student records</li><li>Digitized and organized physical student documents</li></ul><ul class="chips"><li>Data entry</li><li>Records management</li><li>Organization</li></ul></div></li>
-</ul></div></section>
+</ul></div></div></section>
 <section class="band about" id="contact"><div class="in"><h2>Get in <em>Touch</em></h2>
 <p>Email or LinkedIn is the best way to reach me.</p>
 <p class="links"><a href="https://www.linkedin.com/in/rena-patel-nj/">linkedin.com/in/rena-patel-nj</a><a href="mailto:rena.patel224@gmail.com">rena.patel224@gmail.com</a></p><p class="small">Photos by Duc Van and Zac Ong on Unsplash</p></div></section>
 </main>
+<div class="go" hidden><button type="button" data-d="-1" aria-label="Scroll up">&uarr;</button><button type="button" data-d="1" aria-label="Scroll down">&darr;</button></div>
 <script>
 {
 const d=document,h=d.querySelector('.hero'),k=d.querySelector('.sky'),n=d.querySelector('nav');let mx=0,my=0,q=0;
@@ -155,8 +171,23 @@ const ask=()=>{q=q||requestAnimationFrame(paint)};
 addEventListener('scroll',ask,{passive:true});
 h.addEventListener('pointermove',e=>{const b=h.getBoundingClientRect();h.style.setProperty('--x',e.clientX+'px');h.style.setProperty('--y',e.clientY-b.top+'px');if(e.pointerType==='mouse'){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;ask()}});
 if(!calm&&'IntersectionObserver'in window){d.documentElement.classList.add('js');const o=new IntersectionObserver(a=>a.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in2');o.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-d.querySelectorAll('main h2,.card,.sk>div,.job,.about p').forEach(e=>{e.classList.add('rv');o.observe(e)})}
+d.querySelectorAll('main h2,.facts>div,.flip,.sk>div,.about p').forEach(e=>{e.classList.add('rv');o.observe(e)})}
 paint();
+d.querySelectorAll('.flip').forEach(f=>{const sl=[...f.querySelector('.slides').children],nm=f.dataset.names.split('|'),c=d.createElement('div');let i=0;c.className='ctl';
+const mk=(t,l,k,go)=>{const b=d.createElement('button');b.type='button';b.textContent=t;if(k)b.className=k;if(l)b.setAttribute('aria-label',l);b.onclick=go;return b};
+const show=(n,dir)=>{n=(n+sl.length)%sl.length;sl.forEach((e,x)=>{e.hidden=x!==n;e.classList.toggle('sl',x===n);e.style.setProperty('--from',dir<0?'-40px':'40px')});tb.forEach((b,x)=>{b.setAttribute('aria-selected',x===n);b.tabIndex=x===n?0:-1});cnt.textContent=nm[n]+'  '+(n+1)+' / '+sl.length;i=n};
+const turn=(n,dir)=>{const deep=c.getBoundingClientRect().top<95&&f.getBoundingClientRect().top<0;show(n,dir);if(deep)scrollTo({top:scrollY+f.getBoundingClientRect().top-84,behavior:'instant'})};
+const row=d.createElement('div');row.setAttribute('role','tablist');row.setAttribute('aria-label',f.dataset.label);
+const tb=nm.map((t,x)=>{const b=mk(t,'','',()=>turn(x,x-i));b.setAttribute('role','tab');row.append(b);return b});const cnt=d.createElement('b');cnt.setAttribute('aria-live','polite');row.append(cnt);
+row.onkeydown=e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();turn(i+k,k);tb[i].focus()}};
+c.append(mk('←','Previous','ar',()=>turn(i-1,-1)),row,mk('→','Next','ar',()=>turn(i+1,1)));f.prepend(c);show(0,1);
+let X=0,Y=0;f.addEventListener('touchstart',e=>{X=e.touches[0].clientX;Y=e.touches[0].clientY},{passive:true});f.addEventListener('touchend',e=>{const x=e.changedTouches[0].clientX-X,y=e.changedTouches[0].clientY-Y;if(Math.abs(x)>60&&Math.abs(x)>Math.abs(y)*2)turn(i+(x<0?1:-1),x<0?1:-1)},{passive:true})});
+const go=d.querySelector('.go'),[up,dn]=go.children,se=[h,...d.querySelectorAll('main>section')],top=e=>e.getBoundingClientRect().top+scrollY;go.hidden=false;
+go.onclick=e=>{const b=e.target.closest('button');if(!b)return;const y=scrollY,v=innerHeight;let t;
+if(b===dn){const n=se.find(x=>top(x)>y+90);t=n&&top(n)<=y+v+140?top(n):y+v*.8}else{const p=[...se].reverse().find(x=>top(x)<y-20);t=p?Math.max(top(p),y-v*1.2):0}
+scrollTo({top:t,behavior:calm?'instant':'smooth'})};
+const mark=()=>{const y=scrollY,m=d.documentElement.scrollHeight-innerHeight;up.disabled=y<20;dn.disabled=y>m-20;const cur=y>m-20?se[se.length-1]:[...se].reverse().find(x=>top(x)<=y+innerHeight*.4);n.querySelectorAll('div a').forEach(a=>a.hash==='#'+(cur&&cur.id)?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
 }
 </script>
 </body></html>
